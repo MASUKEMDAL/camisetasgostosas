@@ -1,310 +1,924 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Camisetas Gostosas</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camisetas Gostosas | Vista sua Paixão</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-<header>
+<!-- HEADER -->
+<header id="header">
+  <div class="header-inner">
+    <div class="logo">
+      <img src="imagens/logomarca.jpeg" alt="Camisetas Gostosas">
+    </div>
 
-<div class="logo">
-<img src="img/logo.png">
-</div>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#anime">Anime</a>
+      <a href="#games">Games</a>
+      <a href="#filmes">Filmes &amp; Séries</a>
+      <a href="#bandas">Bandas</a>
+      <a href="#streetwear">Streetwear</a>
+      <a href="#feminino">Feminino</a>
+      <a href="#basicas">Básicas</a>
+      <a href="#quem-somos">Quem Somos</a>
+    </nav>
 
-<nav>
-
-<a href="#home">Home</a>
-<a href="#anime">Anime</a>
-<a href="#games">Games</a>
-<a href="#filmes">Filmes & Séries</a>
-<a href="#bandas">Bandas</a>
-<a href="#basicas">Básicas</a>
-<a href="#quem-somos">Quem Somos</a>
-
-</nav>
-
-<div class="cart">
-<i class="fas fa-shopping-cart"></i>
-<span id="cart-count">0</span>
-</div>
-
+    <div class="header-actions">
+      <a href="https://instagram.com/camisetasgostosas" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5534998829396" target="_blank" class="social-icon whatsapp-icon"><i class="fab fa-whatsapp"></i></a>
+      <button class="cart-btn" id="cartBtn">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
 </header>
 
+<!-- HERO CARROSSEL -->
 <section class="hero" id="home">
+  <div class="carousel">
+    <div class="carousel-track" id="carouselTrack">
 
-<div class="hero-content">
+      <div class="slide slide-1">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Nova Coleção</span>
+          <h1>VISTA SUA<br><span>PAIXÃO</span></h1>
+          <p>As melhores estampas geek, anime, games e muito mais.</p>
+          <div class="slide-actions">
+            <a href="#anime" class="btn btn-primary">Ver Coleção</a>
+            <a href="https://wa.me/5534998829396" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Fale Conosco</a>
+          </div>
+        </div>
+      </div>
 
-<h1>VISTA SUA PAIXÃO</h1>
+      <div class="slide slide-2">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Universo Geek</span>
+          <h1>ANIME &amp;<br><span>GAMES</span></h1>
+          <p>Estampas exclusivas dos seus personagens favoritos.</p>
+          <div class="slide-actions">
+            <a href="#games" class="btn btn-primary">Explorar</a>
+            <a href="https://wa.me/5534998829396" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Comprar Agora</a>
+          </div>
+        </div>
+      </div>
 
-<p>
-As melhores camisetas Geek, Anime, Games,
-Filmes, Séries e Bandas.
-</p>
+      <div class="slide slide-3">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Estilo nas Ruas</span>
+          <h1>STREETWEAR<br><span>AUTÊNTICO</span></h1>
+          <p>Moda urbana com identidade. Do asfalto para o mundo.</p>
+          <div class="slide-actions">
+            <a href="#streetwear" class="btn btn-primary">Ver Looks</a>
+            <a href="https://instagram.com/camisetasgostosas" target="_blank" class="btn btn-outline"><i class="fab fa-instagram"></i> Nos Siga</a>
+          </div>
+        </div>
+      </div>
 
-<a href="#anime" class="btn">
-Ver Coleção
-</a>
+      <div class="slide slide-4">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Para Ela</span>
+          <h1>COLEÇÃO<br><span>FEMININA</span></h1>
+          <p>Estilo, conforto e atitude para mulheres que não seguem regras.</p>
+          <div class="slide-actions">
+            <a href="#feminino" class="btn btn-primary">Ver Coleção</a>
+            <a href="https://wa.me/5534998829396" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Pedir Agora</a>
+          </div>
+        </div>
+      </div>
 
-</div>
+    </div>
 
+    <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+
+    <div class="carousel-dots" id="carouselDots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+      <span class="dot" data-index="3"></span>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section class="categorias-section" id="categorias">
+  <div class="container">
+    <div class="section-header">
+      <h2>Nossas Categorias</h2>
+      <p>Encontre a camiseta perfeita para cada estilo</p>
+    </div>
+    <div class="categorias-grid">
+      <a href="#anime" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-dragon"></i></div>
+        <span>Anime</span>
+      </a>
+      <a href="#games" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-gamepad"></i></div>
+        <span>Games</span>
+      </a>
+      <a href="#filmes" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-film"></i></div>
+        <span>Filmes &amp; Séries</span>
+      </a>
+      <a href="#bandas" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-guitar"></i></div>
+        <span>Bandas</span>
+      </a>
+      <a href="#streetwear" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-spray-can"></i></div>
+        <span>Streetwear</span>
+      </a>
+      <a href="#feminino" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-venus"></i></div>
+        <span>Feminino</span>
+      </a>
+      <a href="#basicas" class="categoria-card">
+        <div class="categoria-icon"><i class="fas fa-tshirt"></i></div>
+        <span>Básicas</span>
+      </a>
+    </div>
+  </div>
 </section>
 
 <!-- ANIME -->
+<section id="anime" class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Camisetas Anime</h2>
+      <p>Para quem respira cultura japonesa</p>
+    </div>
+    <div class="products-grid">
 
-<section id="anime">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dragon Ball Z">
+          <div class="product-badge">Mais Vendido</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Dragon Ball Z', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Dragon Ball Z</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Dragon Ball Z', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<h2>🔥 Camisetas Anime</h2>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Naruto Clássico">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Naruto Clássico', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Naruto Clássico</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Naruto Clássico', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="products">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2220329/pexels-photo-2220329.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Attack on Titan">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Attack on Titan', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Attack on Titan</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Attack on Titan', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1831234/pexels-photo-1831234.jpeg?auto=compress&cs=tinysrgb&w=600" alt="One Piece">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('One Piece', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>One Piece</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('One Piece', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/anime1.jpg">
-
-<h3>Blue Eyes White Dragon</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Blue Eyes')">
-Comprar
-</button>
-
-</div>
-
-<div class="card">
-
-<img src="img/anime2.jpg">
-
-<h3>Red Eyes Black Dragon</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Red Eyes')">
-Comprar
-</button>
-
-</div>
-
-</div>
-
+    </div>
+  </div>
 </section>
 
 <!-- GAMES -->
+<section id="games" class="products-section alt-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Camisetas Games</h2>
+      <p>Nível máximo em estilo</p>
+    </div>
+    <div class="products-grid">
 
-<section id="games">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dark Souls">
+          <div class="product-badge">Novo</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Dark Souls', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Dark Souls</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Dark Souls', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<h2>🎮 Camisetas Games</h2>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/159204/game-controller-joystick-joypad-gamepad-159204.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Elden Ring">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Elden Ring', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Elden Ring</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Elden Ring', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="products">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/7915527/pexels-photo-7915527.jpeg?auto=compress&cs=tinysrgb&w=600" alt="The Witcher">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('The Witcher', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>The Witcher</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('The Witcher', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=600" alt="God of War">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('God of War', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>God of War</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('God of War', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/game1.jpg">
-
-<h3>Dark Souls</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Dark Souls')">
-Comprar
-</button>
-
-</div>
-
-<div class="card">
-
-<img src="img/game2.jpg">
-
-<h3>Elden Ring</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Elden Ring')">
-Comprar
-</button>
-
-</div>
-
-</div>
-
+    </div>
+  </div>
 </section>
 
-<!-- FILMES -->
+<!-- FILMES & SERIES -->
+<section id="filmes" class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Filmes &amp; Séries</h2>
+      <p>De fã para fã</p>
+    </div>
+    <div class="products-grid">
 
-<section id="filmes">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1040160/pexels-photo-1040160.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Breaking Bad">
+          <div class="product-badge">Cult</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Breaking Bad', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Breaking Bad</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Breaking Bad', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<h2>🎬 Filmes & Séries</h2>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Peaky Blinders">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Peaky Blinders', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Peaky Blinders</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Peaky Blinders', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="products">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/3807571/pexels-photo-3807571.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Stranger Things">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Stranger Things', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Stranger Things</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Stranger Things', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1266810/pexels-photo-1266810.jpeg?auto=compress&cs=tinysrgb&w=600" alt="The Mandalorian">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('The Mandalorian', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>The Mandalorian</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('The Mandalorian', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/filme1.jpg">
-
-<h3>Breaking Bad</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Breaking Bad')">
-Comprar
-</button>
-
-</div>
-
-<div class="card">
-
-<img src="img/filme2.jpg">
-
-<h3>Peaky Blinders</h3>
-
-<p>R$ 89,90</p>
-
-<button onclick="addCart('Peaky')">
-Comprar
-</button>
-
-</div>
-
-</div>
-
+    </div>
+  </div>
 </section>
 
 <!-- BANDAS -->
+<section id="bandas" class="products-section alt-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Camisetas Bandas</h2>
+      <p>O rock nunca morre</p>
+    </div>
+    <div class="products-grid">
 
-<section id="bandas">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Metallica">
+          <div class="product-badge">Clássico</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Metallica', 99.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Metallica</h3>
+          <div class="product-meta">
+            <span class="price">R$ 99,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Metallica', 99.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<h2>🎸 Camisetas Bandas</h2>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Slipknot">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Slipknot', 99.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Slipknot</h3>
+          <div class="product-meta">
+            <span class="price">R$ 99,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Slipknot', 99.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="products">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1540406/pexels-photo-1540406.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Nirvana">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Nirvana', 99.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Nirvana</h3>
+          <div class="product-meta">
+            <span class="price">R$ 99,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Nirvana', 99.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1771383/pexels-photo-1771383.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pink Floyd">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Pink Floyd', 99.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Pink Floyd</h3>
+          <div class="product-meta">
+            <span class="price">R$ 99,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Pink Floyd', 99.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/banda1.jpg">
+    </div>
+  </div>
+</section>
 
-<h3>Metallica</h3>
+<!-- STREETWEAR -->
+<section id="streetwear" class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Streetwear</h2>
+      <p>Atitude e identidade nas ruas</p>
+    </div>
+    <div class="products-grid">
 
-<p>R$ 89,90</p>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2220329/pexels-photo-2220329.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Urban Graffiti">
+          <div class="product-badge">Exclusiva</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Urban Graffiti', 109.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Urban Graffiti</h3>
+          <div class="product-meta">
+            <span class="price">R$ 109,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Urban Graffiti', 109.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<button onclick="addCart('Metallica')">
-Comprar
-</button>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Street King">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Street King', 109.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Street King</h3>
+          <div class="product-meta">
+            <span class="price">R$ 109,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Street King', 109.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-</div>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hip Hop Vibes">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Hip Hop Vibes', 109.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Hip Hop Vibes</h3>
+          <div class="product-meta">
+            <span class="price">R$ 109,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Hip Hop Vibes', 109.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1831234/pexels-photo-1831234.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Skate Culture">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Skate Culture', 109.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Skate Culture</h3>
+          <div class="product-meta">
+            <span class="price">R$ 109,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Skate Culture', 109.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/banda2.jpg">
+    </div>
+  </div>
+</section>
 
-<h3>Slipknot</h3>
+<!-- FEMININO -->
+<section id="feminino" class="products-section alt-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Coleção Feminina</h2>
+      <p>Para mulheres que ditam tendências</p>
+    </div>
+    <div class="products-grid">
 
-<p>R$ 89,90</p>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/3622608/pexels-photo-3622608.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Floral Punk">
+          <div class="product-badge">Novo</div>
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Floral Punk Fem', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Floral Punk</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>PP</span><span>P</span><span>M</span><span>G</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Floral Punk Fem', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<button onclick="addCart('Slipknot')">
-Comprar
-</button>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2220336/pexels-photo-2220336.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Anime Girl">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Anime Girl Fem', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Anime Girl</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>PP</span><span>P</span><span>M</span><span>G</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Anime Girl Fem', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-</div>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Galaxy Fem">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Galaxy Fem', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Galaxy</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>PP</span><span>P</span><span>M</span><span>G</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Galaxy Fem', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-</div>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rock Goddess">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Rock Goddess Fem', 89.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Rock Goddess</h3>
+          <div class="product-meta">
+            <span class="price">R$ 89,90</span>
+            <div class="sizes"><span>PP</span><span>P</span><span>M</span><span>G</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Rock Goddess Fem', 89.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
+    </div>
+  </div>
 </section>
 
 <!-- BASICAS -->
+<section id="basicas" class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Camisetas Básicas</h2>
+      <p>Qualidade premium no essencial</p>
+    </div>
+    <div class="products-grid">
 
-<section id="basicas">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/3622608/pexels-photo-3622608.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Basic Black">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Basic Black', 59.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Basic Black</h3>
+          <div class="product-meta">
+            <span class="price">R$ 59,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Basic Black', 59.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<h2>🖤 Camisetas Básicas</h2>
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/2220336/pexels-photo-2220336.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Basic White">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Basic White', 59.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Basic White</h3>
+          <div class="product-meta">
+            <span class="price">R$ 59,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Basic White', 59.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="products">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/4009402/pexels-photo-4009402.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Basic Gray">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Basic Gray', 59.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Basic Gray</h3>
+          <div class="product-meta">
+            <span class="price">R$ 59,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Basic Gray', 59.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<div class="card">
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://images.pexels.com/photos/7915527/pexels-photo-7915527.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Basic Navy">
+          <div class="product-overlay">
+            <button class="quick-buy" onclick="addCart('Basic Navy', 59.90)">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Basic Navy</h3>
+          <div class="product-meta">
+            <span class="price">R$ 59,90</span>
+            <div class="sizes"><span>P</span><span>M</span><span>G</span><span>GG</span></div>
+          </div>
+          <button class="btn-comprar" onclick="addCart('Basic Navy', 59.90)">
+            <i class="fas fa-shopping-bag"></i> Comprar
+          </button>
+        </div>
+      </div>
 
-<img src="img/basica1.jpg">
-
-<h3>Basic Black</h3>
-
-<p>R$ 59,90</p>
-
-<button onclick="addCart('Basic Black')">
-Comprar
-</button>
-
-</div>
-
-<div class="card">
-
-<img src="img/basica2.jpg">
-
-<h3>Basic White</h3>
-
-<p>R$ 59,90</p>
-
-<button onclick="addCart('Basic White')">
-Comprar
-</button>
-
-</div>
-
-</div>
-
+    </div>
+  </div>
 </section>
 
-<section class="about" id="quem-somos">
-
-<h2>Quem Somos</h2>
-
-<p>
-
-A Camisetas Gostosas nasceu para unir
-moda streetwear, cultura geek e qualidade premium.
-
-Criamos estampas exclusivas inspiradas nos universos
-que amamos.
-
-</p>
-
+<!-- QUEM SOMOS -->
+<section id="quem-somos" class="about-section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/3622608/pexels-photo-3622608.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipe Camisetas Gostosas">
+        <div class="about-img-badge">Desde 2022</div>
+      </div>
+      <div class="about-text">
+        <span class="about-tag">Nossa História</span>
+        <h2>Quem Somos</h2>
+        <p>
+          Tudo começou em uma noite de sexta-feira, numa sala bagunçada, com três amigos cercados de pizzas, séries e muita vontade de mudar o mundo. Lucas, Pedro e Matheus sempre tiveram em comum a paixão por cultura geek, música e moda — e um dia decidiram que era hora de transformar esse amor em algo real.
+        </p>
+        <p>
+          A Camisetas Gostosas nasceu dessa mistura: a garra de quem acredita nos próprios sonhos, o olho afiado pra tendências e o coração cheio de referências culturais. Cada estampa que criamos carrega uma história, uma emoção, uma memória.
+        </p>
+        <p>
+          Hoje, somos mais do que uma loja. Somos uma comunidade de pessoas que vestem suas paixões sem pedir licença. Porque roupa boa é aquela que conta quem você é, antes mesmo de você abrir a boca.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>+500</strong>
+            <span>Clientes felizes</span>
+          </div>
+          <div class="stat">
+            <strong>+80</strong>
+            <span>Estampas únicas</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>Amigos apaixonados</span>
+          </div>
+        </div>
+        <div class="about-actions">
+          <a href="https://wa.me/5534998829396" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Falar com a Gente</a>
+          <a href="https://instagram.com/camisetasgostosas" target="_blank" class="btn btn-outline-dark"><i class="fab fa-instagram"></i> Nos Siga</a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="contact">
-
-<h2>Contato</h2>
-
-<div class="socials">
-
-<a href="https://wa.me/5531999999999" target="_blank">
-<i class="fab fa-whatsapp"></i>
-WhatsApp
-</a>
-
-<a href="https://instagram.com/camisetasgostosas" target="_blank">
-<i class="fab fa-instagram"></i>
-Instagram
-</a>
-
+<!-- CARRINHO LATERAL -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Meu Carrinho</h3>
+    <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">
+      <i class="fas fa-shopping-bag"></i>
+      <p>Seu carrinho está vazio</p>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total">
+      <span>Total:</span>
+      <strong id="cartTotal">R$ 0,00</strong>
+    </div>
+    <button class="btn-checkout" id="checkoutBtn">
+      <i class="fab fa-whatsapp"></i> Finalizar pelo WhatsApp
+    </button>
+  </div>
 </div>
 
-</section>
-
+<!-- FOOTER -->
 <footer>
+  <div class="container">
+    <div class="footer-grid">
 
-<p>
-© 2025 Camisetas Gostosas.
-Todos os direitos reservados.
-</p>
+      <div class="footer-brand">
+        <img src="imagens/logomarca.jpeg" alt="Camisetas Gostosas" class="footer-logo">
+        <p>Vista o que você ama. Mostre quem você é. Camisetas com alma, estampas com história.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/camisetasgostosas" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/5534998829396" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
 
+      <div class="footer-links">
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#anime">Anime</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#filmes">Filmes &amp; Séries</a></li>
+          <li><a href="#bandas">Bandas</a></li>
+          <li><a href="#streetwear">Streetwear</a></li>
+          <li><a href="#feminino">Feminino</a></li>
+          <li><a href="#basicas">Básicas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="#quem-somos">Quem Somos</a></li>
+          <li><a href="#">Política de Troca</a></li>
+          <li><a href="#">Frete e Entrega</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Fale Conosco</h4>
+        <a href="https://wa.me/5534998829396" target="_blank" class="footer-contact-btn whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <span>WhatsApp</span>
+            <small>(34) 9 9882-9396</small>
+          </div>
+        </a>
+        <a href="https://instagram.com/camisetasgostosas" target="_blank" class="footer-contact-btn instagram">
+          <i class="fab fa-instagram"></i>
+          <div>
+            <span>Instagram</span>
+            <small>@camisetasgostosas</small>
+          </div>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Camisetas Gostosas. Todos os direitos reservados.</p>
+      <p>Feito com paixao por tres amigos que nunca desistiram dos seus sonhos.</p>
+    </div>
+  </div>
 </footer>
 
-<script src="js/script.js"></script>
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/5534998829396" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
 
+<script src="script.js"></script>
 </body>
 </html>
